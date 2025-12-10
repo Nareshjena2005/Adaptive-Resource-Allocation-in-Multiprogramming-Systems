@@ -1,0 +1,51 @@
+Process 1 requests: 8
+Granted to process 1
+Process 2 requests: 10
+Granted to process 2
+Process 3 requests: 6
+Unsafe allocation -> Rolled back
+Process 4 requests: 2
+Granted to process 4
+Process 5 requests: 4
+Unsafe allocation -> Rolled back
+Process 6 requests: 8
+Process 1 requests: 2
+Granted to process 1
+Process 1 completed.
+Process 2 requests: 2
+Granted to process 2
+Process 3 requests: 5
+Granted to process 3
+Process 4 requests: 2
+Granted to process 4
+Process 5 requests: 7
+Process 6 requests: 5
+Process 2 requests: 1
+Granted to process 2
+Process 2 completed.
+Process 3 requests: 4
+Granted to process 3
+Process 4 requests: 1
+Granted to process 4
+Process 5 requests: 3
+Granted to process 5
+Process 6 requests: 6
+Granted to process 6
+Process 3 requests: 1
+Granted to process 3
+Process 4 requests: 1
+Granted to process 4
+Process 4 completed.
+Process 5 requests: 3
+Granted to process 5
+Process 6 requests: 1
+Granted to process 6
+Process 3 requests: 2
+Granted to process 3
+Process 3 completed.
+Process 5 requests: 1
+Granted to process 5
+Process 5 completed.
+Process 6 requests: 1
+Granted to process 6
+Process 6 completed.
